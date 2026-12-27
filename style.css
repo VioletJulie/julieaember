@@ -16,6 +16,7 @@
   --plum:      #5e1f4b;   /* deep plum */
   --accent2:   var(--accent-deep);
   --gold:      #d9a53a;   /* small sparkle only */
+  --spark:     #ff8f4d;   /* bright orange sparkles */
   --violet:    var(--plum);
   --turquoise: var(--plum);
   --pink-soft: #f6c3d2;
@@ -41,6 +42,7 @@
     --accent-deep:#ff8fae;
     --accent2:   var(--accent-deep);
     --gold:      #e8bf5c;
+    --spark:     #ffa66b;
     --violet:    var(--plum);
     --turquoise: var(--plum);
     --pink-soft: #7a3550;

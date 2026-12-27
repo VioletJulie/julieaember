@@ -15,8 +15,8 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
   const ctx = c.getContext('2d');
   let w, h, dots = [];
   const cssVar = (n, f) => getComputedStyle(document.documentElement).getPropertyValue(n).trim() || f;
-  const palette = () => [cssVar('--accent', '#e8336d'), cssVar('--gold', '#d9a53a')];
-  // mostly pink, some gold
+  const palette = () => [cssVar('--accent', '#e8336d'), cssVar('--spark', '#ff8f4d')];
+  // mostly pink, some bright orange
   const pick = () => (Math.random() < .6 ? 0 : 1);
   const make = (fromBottom) => ({
     x: Math.random() * w, y: fromBottom ? h + 10 : Math.random() * h,
