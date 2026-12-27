@@ -1,26 +1,27 @@
 /* ─────────────────────────────────────────────
    Julie Æmber
-   Warm cream, hot pink, violet glow, marigold sun,
-   rising embers, and things that fade in as you scroll.
+   Cream, pink and deep plum, with a little gold sparkle,
+   soft rising sparks, and things that fade in as you scroll.
    ───────────────────────────────────────────── */
 
 :root {
   --bg:        #fff8f3;
   --surface:   #ffffff;
-  --blush:     #fde6e4;
-  --lilac:     #f4ecfd;
+  --blush:     #fde6e9;
+  --lilac:     #f8edf0;   /* soft pink-cream */
   --ink:       #3a1730;
   --muted:     #6e4a62;
-  --accent:    #e8336d;   /* hot pink */
+  --accent:    #e8336d;   /* pink */
   --accent-deep:#c41f58;
-  --accent2:   #ff8f4d;   /* ember orange */
-  --gold:      #f5a524;   /* marigold */
-  --violet:    #8a4fc7;
-  --turquoise: #1fa6a0;
-  --pink-soft: #f9b8cb;
-  --tag-bg:    #ece0fa;
+  --plum:      #5e1f4b;   /* deep plum */
+  --accent2:   var(--accent-deep);
+  --gold:      #d9a53a;   /* small sparkle only */
+  --violet:    var(--plum);
+  --turquoise: var(--plum);
+  --pink-soft: #f6c3d2;
+  --tag-bg:    #fbe1e9;
   --line:      rgba(58, 23, 48, .10);
-  --shadow:    0 14px 40px -18px rgba(138, 79, 199, .35);
+  --shadow:    0 14px 40px -18px rgba(94, 31, 75, .35);
   --radius:    22px;
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans:  "Raleway", system-ui, sans-serif;
@@ -32,17 +33,18 @@
     --bg:        #1d1014;
     --surface:   #2a171f;
     --blush:     #2a141c;
-    --lilac:     #221530;
+    --lilac:     #2a1520;
+    --plum:      #f0a8c6;
     --ink:       #fcebe6;
     --muted:     #d8b3c1;
     --accent:    #ff6f97;
     --accent-deep:#ff8fae;
-    --accent2:   #ffa66b;
-    --gold:      #ffc857;
-    --violet:    #b98bea;
-    --turquoise: #4fd1c5;
+    --accent2:   var(--accent-deep);
+    --gold:      #e8bf5c;
+    --violet:    var(--plum);
+    --turquoise: var(--plum);
     --pink-soft: #7a3550;
-    --tag-bg:    #3a2550;
+    --tag-bg:    #3a1a2a;
     --line:      rgba(255, 255, 255, .10);
     --shadow:    0 14px 40px -18px rgba(0, 0, 0, .7);
     color-scheme: dark;
@@ -65,26 +67,16 @@ h2 { font-size: clamp(2rem, 4.5vw, 2.9rem); margin-bottom: .6rem; }
 h3 { font-size: 1.6rem; margin-bottom: .3rem; }
 p + p { margin-top: 1rem; }
 
-/* gradient script headline (always magical ~~) */
+/* gradient script headline */
 h1 em {
   font-weight: 400;
-  background: linear-gradient(90deg, var(--accent), var(--accent2), var(--gold));
+  background: linear-gradient(90deg, var(--accent), var(--accent-deep));
   -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
   padding-bottom: .1em; padding-right: .1em;
 }
 h1 span { color: var(--accent); }
 
-/* ── Drifting aura + rising embers (behind everything) ── */
-.aura {
-  position: fixed; inset: 0; z-index: -2; pointer-events: none;
-  background:
-    radial-gradient(40rem 30rem at 12% 8%,  color-mix(in srgb, var(--accent) 20%, transparent), transparent 70%),
-    radial-gradient(36rem 30rem at 92% 35%, color-mix(in srgb, var(--violet) 20%, transparent), transparent 70%),
-    radial-gradient(30rem 26rem at 70% 95%, color-mix(in srgb, var(--gold) 22%, transparent), transparent 70%),
-    radial-gradient(28rem 24rem at 5% 80%,  color-mix(in srgb, var(--accent2) 16%, transparent), transparent 70%);
-  animation: drift 24s ease-in-out infinite alternate;
-}
-@keyframes drift { to { transform: translate3d(-2%, 3%, 0) scale(1.06); } }
+/* ── Soft rising sparks (Home page only) ── */
 #sparks { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
 
 /* ── Header ── */
@@ -123,7 +115,7 @@ h1 span { color: var(--accent); }
 
 .tint-blush  { background: color-mix(in srgb, var(--blush) 85%, transparent); }
 .tint-violet { background: color-mix(in srgb, var(--lilac) 85%, transparent); }
-.tint-deep   { background: linear-gradient(150deg, #5b2a86 0%, #a02a6b 100%); color: #fff; }
+.tint-deep   { background: #5e1f4b; color: #fff; }
 .tint-deep .eyebrow { color: #ffc857; }
 .tint-deep .lede { color: #f7e3ff; }
 
@@ -286,7 +278,6 @@ footer small { display: block; margin-top: 1.4rem; opacity: .6; font-size: .8rem
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .aura { animation: none; }
   #sparks { display: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
@@ -298,3 +289,17 @@ footer small { display: block; margin-top: 1.4rem; opacity: .6; font-size: .8rem
 .flow li { background: var(--surface); border-radius: 999px; padding: .7rem 1.4rem; box-shadow: var(--shadow); color: var(--ink); }
 .flow b { color: var(--gold); margin-right: .5rem; }
 footer .quiet { margin-top: .8rem; font-size: .85rem; opacity: .75; }
+
+/* ── Home: photo first, then two doors ── */
+.hello { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; max-width: 1080px; margin: 0 auto; padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1.2rem, 5vw, 3rem); }
+.hello h1 { font-size: clamp(2.6rem, 7vw, 4.4rem); }
+.hello .creds { margin-top: 1rem; font-weight: 600; color: var(--plum); }
+.hello .creds b { color: var(--gold); margin: 0 .4rem; }
+@media (max-width: 760px) { .hello { grid-template-columns: 1fr; text-align: center; } .hello .portrait { max-width: 260px; margin: 0 auto; } }
+.placeholder { margin-top: 1.2rem; padding: 1rem 1.3rem; border: 2px dashed var(--gold); border-radius: 14px; background: #fff7e0; color: #6b4f00; font-size: .95rem; }
+.two-doors { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.4rem; margin-top: 2rem; }
+@media (max-width: 760px) { .two-doors { grid-template-columns: 1fr; } }
+.two-doors .door { padding: 2.2rem 2rem; }
+.two-doors .door.big { border-top-color: var(--accent); }
+.two-doors .door.big h3 { font-size: 2.2rem; }
+.two-doors .door .more { color: var(--accent-deep); }
