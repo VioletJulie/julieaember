@@ -290,3 +290,11 @@ footer small { display: block; margin-top: 1.4rem; opacity: .6; font-size: .8rem
   #sparks { display: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* ── Lesson prices & gentle guidelines ── */
+.offer .price { font-family: var(--serif); font-size: 2.2rem; font-weight: 600; color: var(--accent); margin: .2rem 0 .6rem; line-height: 1.1; }
+.offer .price span { font-family: var(--sans); font-size: 1rem; font-weight: 600; color: var(--muted); }
+.flow { list-style: none; max-width: 640px; margin: 2.2rem auto 2rem; display: grid; gap: .7rem; }
+.flow li { background: var(--surface); border-radius: 999px; padding: .7rem 1.4rem; box-shadow: var(--shadow); color: var(--ink); }
+.flow b { color: var(--gold); margin-right: .5rem; }
+footer .quiet { margin-top: .8rem; font-size: .85rem; opacity: .75; }
