@@ -1,5 +1,5 @@
 /* ─────────────────────────────────────────────
-   Julie Æmber
+   Julie Aember
    Cream, pink and deep plum, with a little gold sparkle,
    soft rising sparks, and things that fade in as you scroll.
    ───────────────────────────────────────────── */
@@ -312,3 +312,6 @@ footer .quiet { margin-top: .8rem; font-size: .85rem; opacity: .75; }
 .photo.wide { aspect-ratio: 4 / 3; object-position: 50% 40%; }
 .testimonial .quote { text-align: left; font-size: clamp(1.25rem, 2.6vw, 1.6rem); }
 @media (max-width: 760px) { .testimonial .quote { text-align: center; } }
+
+/* Aember: the A and e sit a little closer than normal text */
+.logo .ae { letter-spacing: -0.09em; }
