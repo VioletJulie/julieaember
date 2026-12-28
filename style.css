@@ -304,3 +304,7 @@ footer .quiet { margin-top: .8rem; font-size: .85rem; opacity: .75; }
 .two-doors .door.big { border-top-color: var(--accent); }
 .two-doors .door.big h3 { font-size: 2.2rem; }
 .two-doors .door .more { color: var(--accent-deep); }
+
+.page-hero .creds { margin-top: 1rem; font-weight: 600; color: var(--plum); }
+.page-hero .creds b { color: var(--gold); margin: 0 .4rem; }
+.hello p:not(.eyebrow):not(.lede):not(.creds) { margin-top: 1rem; }
