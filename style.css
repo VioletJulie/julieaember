@@ -308,3 +308,7 @@ footer .quiet { margin-top: .8rem; font-size: .85rem; opacity: .75; }
 .page-hero .creds { margin-top: 1rem; font-weight: 600; color: var(--plum); }
 .page-hero .creds b { color: var(--gold); margin: 0 .4rem; }
 .hello p:not(.eyebrow):not(.lede):not(.creds) { margin-top: 1rem; }
+
+.photo.wide { aspect-ratio: 4 / 3; object-position: 50% 40%; }
+.testimonial .quote { text-align: left; font-size: clamp(1.25rem, 2.6vw, 1.6rem); }
+@media (max-width: 760px) { .testimonial .quote { text-align: center; } }
