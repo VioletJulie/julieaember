@@ -315,3 +315,7 @@ footer .quiet { margin-top: .8rem; font-size: .85rem; opacity: .75; }
 
 /* Aember: the A and e sit a little closer than normal text */
 .logo .ae { letter-spacing: -0.09em; }
+
+/* Leaders redesign (preview) */
+.offer.wide { grid-column: 1 / -1; }
+.rename { display: inline-block; margin-left: .5rem; padding: .1rem .55rem; border: 2px dashed var(--gold); border-radius: 999px; background: #fff7e0; color: #6b4f00; font-family: var(--sans); font-size: .75rem; font-weight: 600; vertical-align: middle; }
